@@ -27,10 +27,12 @@
 </p>
 </p>    
 
-<summary><h2 style="display: inline-block">My bonsai</summary>
-<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
-[![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)
-
+<div id="user-content-toc">
+  <ul align="center">
+   <summary><h2 style="display: inline-block">My bonsai</summary>
+  </ul>
+    <!--- [![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)
+</div>
 <!--## My Stats
 <!-- ![Marilenas's GitHub stats](https://github-readme-stats.vercel.app/api?username=marilenakosma&show_icons=true&theme=bear)
 
