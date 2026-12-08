@@ -10,7 +10,7 @@
 </div>
 
 <!--Intro start-->
-- 🔭 I’m currently working on **Web Development**
+- 🔭 I’m currently working on learning **Angular 22, UI/UX and AI foundations**
 
 <!--h1 without bottom border-->
 <div id="user-content-toc">
@@ -21,7 +21,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,java,html,css,vue,react,angular,postgres,github,git,js,ts,npm,mysql,nextjs,nodejs,py,qt,wordpress&perline=14" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,java,html,css,vue,react,angular,postgres,github,git,js,ts,npm,mysql,nextjs,nodejs&perline=14" />
   </a>
 </p>
 </p>        
