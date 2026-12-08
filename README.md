@@ -30,7 +30,9 @@
 <div id="user-content-toc">
   <ul align="center">
    <summary><h2 style="display: inline-block">My bonsai</summary>
+     <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
   </ul>
+</div>
     <!--- [![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)
 </div>
 <!--## My Stats
