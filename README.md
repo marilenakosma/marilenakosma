@@ -18,6 +18,7 @@
     <summary><h2 style="display: inline-block">Technologies That I Have Used👨🏻‍💻</h2></summary>
   </ul>
 </div>
+
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
@@ -25,6 +26,8 @@
   </a>
 </p>
 </p>        
+
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 <!--## My Stats
 <!-- ![Marilenas's GitHub stats](https://github-readme-stats.vercel.app/api?username=marilenakosma&show_icons=true&theme=bear)
